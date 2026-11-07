@@ -15,7 +15,7 @@
       <EnglishText>BOND: %03d</EnglishText>
       <Notes/>
       <Id>2</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>133</PointerOffset>
@@ -23,7 +23,7 @@
       <EnglishText>HP: %05d</EnglishText>
       <Notes/>
       <Id>3</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>142</PointerOffset>
@@ -31,7 +31,7 @@
       <EnglishText>NEXT: %07d/%07d</EnglishText>
       <Notes/>
       <Id>4</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>158</PointerOffset>
@@ -39,7 +39,7 @@
       <EnglishText>P.ATK : %04d</EnglishText>
       <Notes/>
       <Id>5</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>171</PointerOffset>
@@ -47,7 +47,7 @@
       <EnglishText>LV: %03d</EnglishText>
       <Notes/>
       <Id>6</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>142</PointerOffset>
@@ -55,7 +55,7 @@
       <EnglishText>NEXT: %07d/%07d</EnglishText>
       <Notes/>
       <Id>7</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>180</PointerOffset>
@@ -63,7 +63,7 @@
       <EnglishText>GALD: %09d</EnglishText>
       <Notes/>
       <Id>8</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>193</PointerOffset>
@@ -71,7 +71,7 @@
       <EnglishText>Skip</EnglishText>
       <Notes/>
       <Id>9</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>203</PointerOffset>
@@ -79,7 +79,7 @@
       <EnglishText>Next</EnglishText>
       <Notes/>
       <Id>10</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>209</PointerOffset>
@@ -87,7 +87,7 @@
       <EnglishText>Completion Reward: You've earned %d GALD!</EnglishText>
       <Notes/>
       <Id>11</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>245</PointerOffset>
@@ -95,7 +95,7 @@
       <EnglishText>You were unable to obtain the completion reward.</EnglishText>
       <Notes/>
       <Id>12</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>279</PointerOffset>
@@ -103,7 +103,7 @@
       <EnglishText>Requirements for reward weapon have been met!</EnglishText>
       <Notes/>
       <Id>13</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>305</PointerOffset>
@@ -111,7 +111,7 @@
       <EnglishText>You can obtain reward weapons from the linked site.</EnglishText>
       <Notes/>
       <Id>14</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>343</PointerOffset>
@@ -121,7 +121,7 @@ HPの上限が上昇しました</JapaneseText>
 Max HP has increased</EnglishText>
       <Notes/>
       <Id>15</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>370</PointerOffset>
@@ -129,7 +129,7 @@ Max HP has increased</EnglishText>
       <EnglishText>HP %d → %d</EnglishText>
       <Notes/>
       <Id>16</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>383</PointerOffset>
@@ -139,7 +139,7 @@ Max HP has increased</EnglishText>
 more accessories.</EnglishText>
       <Notes/>
       <Id>17</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>436</PointerOffset>
@@ -147,7 +147,7 @@ more accessories.</EnglishText>
       <EnglishText>P.ATK has increased</EnglishText>
       <Notes/>
       <Id>18</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>458</PointerOffset>
@@ -155,7 +155,7 @@ more accessories.</EnglishText>
       <EnglishText>P.ATK %d → %d</EnglishText>
       <Notes/>
       <Id>19</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>475</PointerOffset>
@@ -165,7 +165,7 @@ more accessories.</EnglishText>
 time has been reduced.</EnglishText>
       <Notes/>
       <Id>20</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>520</PointerOffset>
@@ -173,7 +173,7 @@ time has been reduced.</EnglishText>
       <EnglishText>You can now assign new spells</EnglishText>
       <Notes/>
       <Id>21</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>548</PointerOffset>
@@ -181,7 +181,7 @@ time has been reduced.</EnglishText>
       <EnglishText>and artes to your partner.</EnglishText>
       <Notes/>
       <Id>22</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>576</PointerOffset>
@@ -189,7 +189,7 @@ time has been reduced.</EnglishText>
       <EnglishText>Linked Mystic Artes are now available.</EnglishText>
       <Notes/>
       <Id>23</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>610</PointerOffset>
@@ -197,7 +197,7 @@ time has been reduced.</EnglishText>
       <EnglishText>Press the △ button during a Mystic Arte to activate them.</EnglishText>
       <Notes/>
       <Id>24</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>648</PointerOffset>
@@ -205,7 +205,7 @@ time has been reduced.</EnglishText>
       <EnglishText>The number of times you can use</EnglishText>
       <Notes/>
       <Id>25</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>662</PointerOffset>
@@ -213,7 +213,7 @@ time has been reduced.</EnglishText>
       <EnglishText>Linked Mystic Arte has increased.</EnglishText>
       <Notes/>
       <Id>26</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
   </Strings>
 </MenuText>

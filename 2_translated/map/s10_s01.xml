@@ -88,11 +88,11 @@
     <Entry>
       <PointerOffset/>
       <JapaneseText>女だからって手加減はしねぇぞ</JapaneseText>
-      <EnglishText>I ain't goin' easy on ya just 'cause you're a woman.</EnglishText>
+      <EnglishText>I ain't goin' easy on ya just ‘cause you're a woman.</EnglishText>
       <Notes/>
       <SpeakerId>0</SpeakerId>
       <Id>0</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -104,7 +104,7 @@ against me if you get hurt, mister delinquent.</EnglishText>
  | Audio file: na/NA03_S101_C0020_022.na</Notes>
       <SpeakerId>1</SpeakerId>
       <Id>1</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -115,7 +115,7 @@ against me if you get hurt, mister delinquent.</EnglishText>
  | Audio file: na/NA03_S101_C0030_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>2</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -126,7 +126,7 @@ against me if you get hurt, mister delinquent.</EnglishText>
  | Audio file: na/NA03_S101_C0040_036.na</Notes>
       <SpeakerId>3</SpeakerId>
       <Id>3</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -137,7 +137,7 @@ against me if you get hurt, mister delinquent.</EnglishText>
  | Audio file: na/NA03_S101_C0050_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>4</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -148,7 +148,7 @@ against me if you get hurt, mister delinquent.</EnglishText>
  | Audio file: na/NA03_S101_C0060_114.na</Notes>
       <SpeakerId>4</SpeakerId>
       <Id>5</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -159,7 +159,7 @@ the town burst in with their festive spirit!</EnglishText>
  | 天の声・天の声：１</Notes>
       <SpeakerId>5</SpeakerId>
       <Id>6</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -170,7 +170,7 @@ and win the fight against Marta and Emil!</EnglishText>
  | 天の声・天の声：２</Notes>
       <SpeakerId>5</SpeakerId>
       <Id>7</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -182,7 +182,7 @@ with me if you're that damn weak!</EnglishText>
  | Audio file: na/NA03_S101_D0010_020.na</Notes>
       <SpeakerId>0</SpeakerId>
       <Id>8</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -193,7 +193,7 @@ with me if you're that damn weak!</EnglishText>
  | Audio file: na/NA03_S101_D0020_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>9</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -204,18 +204,18 @@ with me if you're that damn weak!</EnglishText>
  | Audio file: na/NA03_S101_D0030_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>10</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
       <JapaneseText>ヒャヒャヒャ、全員ブチのめしてやるぜー！</JapaneseText>
-      <EnglishText>Hyahahehe! Let's knock 'em all flat on their asses!</EnglishText>
+      <EnglishText>Hyahahehe! Let's knock ‘em all flat on their asses!</EnglishText>
       <Notes>Iスパーダ編／ステージ途中１
  | スパーダ・会話２：４
  | Audio file: na/NA03_S101_D0040_020.na</Notes>
       <SpeakerId>0</SpeakerId>
       <Id>11</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -226,7 +226,7 @@ with me if you're that damn weak!</EnglishText>
  | Audio file: na/NA03_S101_D0050_036.na</Notes>
       <SpeakerId>3</SpeakerId>
       <Id>12</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -236,7 +236,7 @@ with me if you're that damn weak!</EnglishText>
  | 天の声・天の声：３</Notes>
       <SpeakerId>5</SpeakerId>
       <Id>13</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -247,7 +247,7 @@ with me if you're that damn weak!</EnglishText>
  | Audio file: na/NA03_S101_E0010_022.na</Notes>
       <SpeakerId>1</SpeakerId>
       <Id>14</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -258,7 +258,7 @@ with me if you're that damn weak!</EnglishText>
  | Audio file: na/NA03_S101_E0020_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>15</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -270,7 +270,7 @@ Shut your trap and let me knock you out already!</EnglishText>
  | Audio file: na/NA03_S101_E0030_036.na</Notes>
       <SpeakerId>3</SpeakerId>
       <Id>16</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -281,19 +281,19 @@ Shut your trap and let me knock you out already!</EnglishText>
  | Audio file: na/NA03_S101_E0040_020.na</Notes>
       <SpeakerId>0</SpeakerId>
       <Id>17</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
       <JapaneseText>こっちの方が話が早くてオレは好きだぜ！</JapaneseText>
-      <EnglishText>I like it more that way, 'cause it gets
+      <EnglishText>I like it more that way, ‘cause it gets
 this whole thing wrapped up faster!</EnglishText>
       <Notes>Iスパーダ編／ステージ途中２
  | スパーダ・会話３：５
  | Audio file: na/NA03_S101_E0050_020.na</Notes>
       <SpeakerId>0</SpeakerId>
       <Id>18</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -303,7 +303,7 @@ this whole thing wrapped up faster!</EnglishText>
  | 天の声・天の声：４</Notes>
       <SpeakerId>5</SpeakerId>
       <Id>19</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -315,7 +315,7 @@ delinquent against your will, aren't you?</EnglishText>
  | Audio file: na/NA03_S101_F0010_022.na</Notes>
       <SpeakerId>1</SpeakerId>
       <Id>20</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -326,7 +326,7 @@ delinquent against your will, aren't you?</EnglishText>
  | Audio file: na/NA03_S101_F0020_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>21</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -337,7 +337,7 @@ delinquent against your will, aren't you?</EnglishText>
  | Audio file: na/NA03_S101_F0030_022.na</Notes>
       <SpeakerId>1</SpeakerId>
       <Id>22</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -349,7 +349,7 @@ Women who assume too much are the worst.</EnglishText>
  | Audio file: na/NA03_S101_F0040_020.na</Notes>
       <SpeakerId>0</SpeakerId>
       <Id>23</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -360,7 +360,7 @@ Women who assume too much are the worst.</EnglishText>
  | Audio file: na/NA03_S101_G0010_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>24</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -372,7 +372,7 @@ I decided that on my own.</EnglishText>
  | Audio file: na/NA03_S101_G0020_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>25</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -383,7 +383,7 @@ I decided that on my own.</EnglishText>
  | Audio file: na/NA03_S101_G0030_020.na</Notes>
       <SpeakerId>0</SpeakerId>
       <Id>26</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -395,7 +395,7 @@ guys like you are too weak for that.</EnglishText>
  | Audio file: na/NA03_S101_G0040_036.na</Notes>
       <SpeakerId>3</SpeakerId>
       <Id>27</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -406,7 +406,7 @@ guys like you are too weak for that.</EnglishText>
  | Audio file: na/NA03_S101_H0010_022.na</Notes>
       <SpeakerId>1</SpeakerId>
       <Id>28</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -417,7 +417,7 @@ guys like you are too weak for that.</EnglishText>
  | Audio file: na/NA03_S101_I0010_036.na</Notes>
       <SpeakerId>3</SpeakerId>
       <Id>29</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -429,7 +429,7 @@ I'm gonna wipe the floor with you!</EnglishText>
  | Audio file: na/NA03_S101_I0020_036.na</Notes>
       <SpeakerId>3</SpeakerId>
       <Id>30</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -440,7 +440,7 @@ I'm gonna wipe the floor with you!</EnglishText>
  | Audio file: na/NA03_S101_J0010_022.na</Notes>
       <SpeakerId>1</SpeakerId>
       <Id>31</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -451,7 +451,7 @@ I'm gonna wipe the floor with you!</EnglishText>
  | Audio file: na/NA03_S101_J0020_020.na</Notes>
       <SpeakerId>0</SpeakerId>
       <Id>32</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -463,7 +463,7 @@ if you wanna refute her delinquent claims.</EnglishText>
  | Audio file: na/NA03_S101_J0030_019.na</Notes>
       <SpeakerId>2</SpeakerId>
       <Id>33</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -474,7 +474,7 @@ if you wanna refute her delinquent claims.</EnglishText>
  | Audio file: na/NA03_S101_K0010_022.na</Notes>
       <SpeakerId>1</SpeakerId>
       <Id>34</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -485,7 +485,7 @@ if you wanna refute her delinquent claims.</EnglishText>
  | Audio file: na/NA03_S101_K0020_020.na</Notes>
       <SpeakerId>0</SpeakerId>
       <Id>35</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
   </Strings>
   <Strings>
@@ -498,7 +498,7 @@ if you wanna refute her delinquent claims.</EnglishText>
  | ダイアログ・通達：１</Notes>
       <SpeakerId>6</SpeakerId>
       <Id>36</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -508,7 +508,7 @@ if you wanna refute her delinquent claims.</EnglishText>
  | ダイアログ・通達：２</Notes>
       <SpeakerId>7</SpeakerId>
       <Id>37</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -518,7 +518,7 @@ if you wanna refute her delinquent claims.</EnglishText>
  | ダイアログ・通達：３</Notes>
       <SpeakerId>8</SpeakerId>
       <Id>38</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset/>
@@ -528,7 +528,7 @@ if you wanna refute her delinquent claims.</EnglishText>
  | ダイアログ・通達：４</Notes>
       <SpeakerId>9</SpeakerId>
       <Id>39</Id>
-      <Status>Proofreading</Status>
+      <Status>Done</Status>
     </Entry>
   </Strings>
 </SceneText>

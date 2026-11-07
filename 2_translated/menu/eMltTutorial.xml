@@ -31,7 +31,7 @@
       <EnglishText>A・CC (Aggressive Chain Capacity) regenerates automatically, </EnglishText>
       <Notes/>
       <Id>4</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>342</PointerOffset>
@@ -39,7 +39,7 @@
       <EnglishText>but landing a normal attack will make it regenerate even faster!</EnglishText>
       <Notes/>
       <Id>5</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>388</PointerOffset>
@@ -47,7 +47,7 @@
       <EnglishText>Once the PG (Partner Gauge) is more than half full, you can perform</EnglishText>
       <Notes/>
       <Id>6</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>434</PointerOffset>
@@ -55,7 +55,7 @@
       <EnglishText>a Partner Attack by pressing the △ button. It's also effective for dodging.</EnglishText>
       <Notes/>
       <Id>7</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>490</PointerOffset>
@@ -79,7 +79,7 @@
       <EnglishText>When the LG (Limit Gauge) is at MAX, press L + R to activate Overlimit! </EnglishText>
       <Notes/>
       <Id>10</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>652</PointerOffset>
@@ -87,7 +87,7 @@
       <EnglishText>Your character will be powered up for a certain period of time!</EnglishText>
       <Notes/>
       <Id>11</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>712</PointerOffset>
@@ -95,7 +95,7 @@
       <EnglishText>Defeating enemies boosts your tension, triggering various bonus!</EnglishText>
       <Notes/>
       <Id>12</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>770</PointerOffset>
@@ -103,7 +103,7 @@
       <EnglishText>You can check the active bonus by pressing the START button!</EnglishText>
       <Notes/>
       <Id>13</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>817</PointerOffset>
@@ -111,7 +111,7 @@
       <EnglishText>Use the d-pad to rotate the camera left and right. No matter how much you </EnglishText>
       <Notes/>
       <Id>14</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>865</PointerOffset>
@@ -119,7 +119,7 @@
       <EnglishText>move the camera, pressing the R button will return it to a front-facing view.</EnglishText>
       <Notes/>
       <Id>15</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>918</PointerOffset>
@@ -127,7 +127,7 @@
       <EnglishText>The final hit of a normal attack or certain artes can break an enemy's guard.</EnglishText>
       <Notes/>
       <Id>16</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>980</PointerOffset>
@@ -135,7 +135,7 @@
       <EnglishText>Using the analog stick + □ button to circle behind an enemy is also effective.</EnglishText>
       <Notes/>
       <Id>17</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1038</PointerOffset>
@@ -143,7 +143,7 @@
       <EnglishText>Partner Attacks and Twin Brave Mode also have</EnglishText>
       <Notes/>
       <Id>18</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1086</PointerOffset>
@@ -151,7 +151,7 @@
       <EnglishText>the ability to breaks the enemy's guard!</EnglishText>
       <Notes/>
       <Id>19</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1134</PointerOffset>
@@ -159,7 +159,7 @@
       <EnglishText>While in Over Limit mode, press L + R to unleash the Mystic Arte you’ve set!</EnglishText>
       <Notes/>
       <Id>20</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1194</PointerOffset>
@@ -167,7 +167,7 @@
       <EnglishText>Your LG will be depleted, but this can turn the tide with your powerful attack!</EnglishText>
       <Notes/>
       <Id>21</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1250</PointerOffset>
@@ -175,7 +175,7 @@
       <EnglishText>Every time you land a 10 K.O., your enemies will drop even more Gald!</EnglishText>
       <Notes/>
       <Id>22</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1304</PointerOffset>
@@ -183,7 +183,7 @@
       <EnglishText>Raise your tension or use TB Mode to increase the amount even further!</EnglishText>
       <Notes/>
       <Id>23</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1366</PointerOffset>
@@ -191,7 +191,7 @@
       <EnglishText>On the pause menu, your partner's AI will appear in the top-left corner.</EnglishText>
       <Notes/>
       <Id>24</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1428</PointerOffset>
@@ -199,7 +199,7 @@
       <EnglishText>Use L and R to switch your partner's behavior in battle.</EnglishText>
       <Notes/>
       <Id>25</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1476</PointerOffset>
@@ -207,7 +207,7 @@
       <EnglishText>If your bond level with your partner is high,</EnglishText>
       <Notes/>
       <Id>26</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1528</PointerOffset>
@@ -215,7 +215,7 @@
       <EnglishText>you'll earn more Exp and Gald after clearing a stage!</EnglishText>
       <Notes/>
       <Id>27</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1580</PointerOffset>
@@ -223,7 +223,7 @@
       <EnglishText>Collect power-up items during a stage to level up</EnglishText>
       <Notes/>
       <Id>28</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1618</PointerOffset>
@@ -231,7 +231,7 @@
       <EnglishText>your weapons and accessories!</EnglishText>
       <Notes/>
       <Id>29</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1666</PointerOffset>
@@ -239,7 +239,7 @@
       <EnglishText>Equipping accessories grants special effects!</EnglishText>
       <Notes/>
       <Id>30</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1716</PointerOffset>
@@ -247,7 +247,7 @@
       <EnglishText>Playing with an accessory equipped allows it to level up!</EnglishText>
       <Notes/>
       <Id>31</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1774</PointerOffset>
@@ -255,7 +255,7 @@
       <EnglishText>If you've mastered a linked Mystic Arte, press △ while the Mystic Arte is in effect!</EnglishText>
       <Notes/>
       <Id>32</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1834</PointerOffset>
@@ -263,7 +263,7 @@
       <EnglishText>Your partner will unleash their Mystic Arte right after yours!</EnglishText>
       <Notes/>
       <Id>33</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1890</PointerOffset>
@@ -271,7 +271,7 @@
       <EnglishText>If the enemy's weapon is glowing, that's a sign they're about to attack! </EnglishText>
       <Notes/>
       <Id>34</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1936</PointerOffset>
@@ -279,7 +279,7 @@
       <EnglishText>Watch out!</EnglishText>
       <Notes/>
       <Id>35</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>1948</PointerOffset>
@@ -287,7 +287,7 @@
       <EnglishText>Press the □ button to block attacks! Even if you get knocked back, </EnglishText>
       <Notes/>
       <Id>36</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>2004</PointerOffset>
@@ -295,7 +295,7 @@
       <EnglishText>pressing the □ button in midair will let you avoid getting knocked down!</EnglishText>
       <Notes/>
       <Id>37</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>2058</PointerOffset>
@@ -303,7 +303,7 @@
       <EnglishText>Use the □ button and analog stick to move in steps and you're </EnglishText>
       <Notes/>
       <Id>38</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>2100</PointerOffset>
@@ -311,7 +311,7 @@
       <EnglishText>invincible while moving! Position yourself strategically!</EnglishText>
       <Notes/>
       <Id>39</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>2146</PointerOffset>
@@ -319,7 +319,7 @@
       <EnglishText>Each Arte has an element, and each one has a special effect!</EnglishText>
       <Notes/>
       <Id>40</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
     <Entry>
       <PointerOffset>2196</PointerOffset>
@@ -327,7 +327,7 @@
       <EnglishText>Use these elements to your advantage in battle!</EnglishText>
       <Notes/>
       <Id>41</Id>
-      <Status>Editing</Status>
+      <Status>Done</Status>
     </Entry>
   </Strings>
 </MenuText>
